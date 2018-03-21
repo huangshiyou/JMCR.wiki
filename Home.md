@@ -6,7 +6,7 @@ MCR is a stateless model checker powered by an efficient reduction algorithm. It
 
 The current version of MCR is implemented in Java using [ASM](http://asm.ow2.org/) and [Z3](https://github.com/Z3Prover/z3). The workflow of MCR is as follows.
 
-<div style="text-align:center"><img src="figs/mcr.png" alt="Drawing" style="width: 220px;" /></div>
+<div style="text-align:center"><img src="https://github.com/huangshiyou/JMCR/blob/master/figs/mcr.png" alt="Drawing" style="width: 180px;" /></div>
 
 It contains three major steps:
 
